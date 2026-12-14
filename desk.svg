@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 264" width="1000" height="264">
+<title>Shubhanggam Parajuli — Healthcare Analytics, Accounting and Applied AI</title>
+<style>
+text{fill:#0d284a;font-family:Arial,sans-serif}
+.trace{stroke-dasharray:1500;animation:draw 3s ease-out}
+@keyframes draw{from{stroke-dashoffset:1500}to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.trace{animation:none}}
+</style>
+<rect width="1000" height="264" fill="#f8f1e4"/>
+<path stroke="#de622e" stroke-width="5" d="M40 39H93"/>
+<text x="111" y="45" style="font: bold 17px monospace;letter-spacing:2px">WORK BY SUBU</text>
+<text x="36" y="119" style="font:bold 67px Georgia,serif;letter-spacing:-2px">Shubhanggam Parajuli.</text>
+<text x="41" y="160" font-size="23">Healthcare Analytics  /  Accounting  /  Applied AI</text>
+<rect y="187" width="1000" height="77" fill="#0d284a"/>
+<path d="M0 206H1000M0 226H1000M0 246H1000" stroke="#224260"/>
+<path class="trace" d="M0 232H96l13 -12 13 12h17l9 12 12 -46 12 56 11 -22h63q24 -25 48 0t48 0Q414 185 476 221T590 220L630 233 680 217 702 226 745 203 780 213 817 199 846 220 876 212 918 235 960 213H1000" stroke="#7ce8c6" stroke-width="3.4" stroke-linejoin="round" fill="none"/>
+<circle cx="960" cy="213" r="6" fill="#ff924f"/>
+</svg>
