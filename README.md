@@ -4,7 +4,7 @@
 
 *Born in Nepal. Educated in Illinois. Experienced in Boston.*
 
-[Portfolio](#problems-ive-worked-on) · [LinkedIn](https://linkedin.com/in/shubhanggam-parajuli-047651270) · [Résumé](#résumé) · [Email](mailto:sparajuli22@augustana.edu)
+[Portfolio](https://subuparajuli.github.io/) · [LinkedIn](https://linkedin.com/in/shubhanggam-parajuli-047651270) · [Résumé](#résumé) · [Email](mailto:sparajuli22@augustana.edu)
 
 ## A little about me
 
@@ -66,4 +66,4 @@ I grew up in Nepal, follow soccer and love experimenting with recipes. I co-foun
 
 I’m interested in opportunities in healthcare analytics, financial analytics, accounting and applied AI.
 
-[Portfolio](#problems-ive-worked-on) · [LinkedIn](https://linkedin.com/in/shubhanggam-parajuli-047651270) · [Email](mailto:sparajuli22@augustana.edu) · [Résumé](#résumé)
+[Portfolio](https://subuparajuli.github.io/) · [LinkedIn](https://linkedin.com/in/shubhanggam-parajuli-047651270) · [Email](mailto:sparajuli22@augustana.edu) · [Résumé](#résumé)
